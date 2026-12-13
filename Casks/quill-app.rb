@@ -1,6 +1,6 @@
 cask "quill-app" do
-  version "2026.1212.7257"
-  sha256 "0554966eac9c3d1986d3d57f07219eb97a85b9c346fd7b027d129cca239d70c7"
+  version "2026.1213.7270"
+  sha256 "2861a06a2e3b54150c7c863eb6625b78e794cb8ba34da3fc051cb5343d8f2a84"
 
   url "https://github.com/shinycake/quill/releases/download/v#{version}/quill-macos-aarch64.zip"
   name "Quill"
